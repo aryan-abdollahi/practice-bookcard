@@ -4,61 +4,109 @@
   box-sizing: border-box;
 }
 @font-face {
-    font-family: iranyekan;
-    src: url(Assets/fonts/IRANSansWeb-FaNum.woff2);
+  font-family: iranyekan;
+  src: url(Assets/fonts/IRANSansWeb-FaNum.woff2);
 }
-body{
-    font-family: iranyekan;
+body {
+  font-family: iranyekan;
 }
-main{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    background-color: rgb(238, 238,238 );
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: pink;
 }
 .hero-section {
   border: 1px solid black;
-  background-color: whitesmoke;
-  
+  background-color: white;
 }
-.container-header{
-    display: flex;
-justify-content: center;
-align-items: center;
+.container-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-
-.product-list-item-discount{
-    display: inline-table;
-background-color: rgb(255, 111,98);
-border-radius: 15px;
-color: #ffffff;
-font-size: 16px;
-font-style: normal;
-font-weight: 700;
-line-height: normal;
-padding: 12px;
-text-align: center;
-border-bottom-right-radius: 15px;
-padding-bottom: 12px;
-padding-left: 12px;
-padding-right: 12px;
-padding-top: 12px;
+.product-list-item-discount {
+  display: inline-table;
+  background-attachment: scroll;
+  background-clip: border-box;
+  background-color: rgb(255, 111, 98);
+  border-radius: 15px;
+  color: #ffffff;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding: 12px;
+  text-align: center;
+  border-bottom-right-radius: 15px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 12px;
 }
-.container-price-off{
-color: #252432;
-display: -webkit-box;
-font-size: 16px;
-font-style: normal;
-font-weight: 700;
-height: 27px;
-line-height: 27px;
-margin-top: 4px;
-overflow: hidden;
-text-align: end;
-cursor: pointer;
+.container-price-off {
+  color: #252432;
+  display: -webkit-box;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  height: 27px;
+  line-height: 27px;
+  margin-top: 4px;
+  overflow: hidden;
+  text-align: end;
+  cursor: pointer;
 }
-.product-list-item-hor-sepz-1{
-
+.container-price {
+  display: block;
+  color: #252432;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-align: left;
+}
+.product-list-item-price-final {
+  color: #252432;
+  display: -webkit-box;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  height: 27px;
+  line-height: 27px;
+  margin-top: 4px;
+  overflow: hidden;
+  text-align: end;
+}
+.container-price-off {
+  color: #949495;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  height: 20px;
+  line-height: 18px;
+  text-align: end;
+  text-decoration-color: rgb(148, 148, 149);
+  text-decoration: line-through;
+}
+.product-list-item-label {
+  display: block;
+  color: rgb(37, 36, 50);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-align: right;
+}
+.product-list-item-producer {
+  display: -webkit-box;
+  color: #252432;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  height: 20px;
+  line-height: 19px;
+  margin-top: 4px;
 }
